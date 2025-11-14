@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hearing Aids</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styless.css">
+  <style>
+    /* Custom CSS for page styling */
+  /* Custom CSS for page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4; /* Light background for better contrast */
+}
+
+header {
+  background-color: #003366; /* Dark blue background */
+  color: #fff; /* White text color */
+  padding: 20px 10px; /* Reduced padding for better responsiveness */
+  text-align: center;
+  font-size: 1.3rem; /* Adjusted font size */
+}
+
+header h1 {
+  margin-bottom: 5px;
+  font-size: 1.8rem; /* Larger font size for the main title */
+}
+
+.header-content nav ul {
+  list-style-type: none; /* Remove default list style */
+  padding: 0; /* Remove default padding */
+}
+
+.header-content nav ul li {
+  display: inline; /* Horizontal layout for nav items */
+  margin-right: 20px; /* Spacing between items */
+}
+
+.header-content nav ul li a {
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  transition: background-color 0.3s; /* Smooth background color transition */
+}
+
+.header-content nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.3); /* Light hover effect */
+}
+
+.transparent-image {
+  text-align: center;
+  margin: 40px 0 60px; /* Add bottom margin to create space below the quiz section */
+}
+
+.transparent-image img {
+  max-width: 100%;
+  height: auto;
+  opacity: 0.8;
+  border-radius: 10px; /* Rounded corners for images */
+}
+
+.types-of-aids {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: center;
+  margin-bottom: 40px; /* Adjust margin as needed */
+}
+
+.types-of-aids div { /* Targeting the div containing h2 */
+  width: 100%; /* Full width for centering */
+  text-align: center; /* Center the text */
+  margin-bottom: 20px; /* Optional: Add space below the heading */
+}
+
+.types-of-aids h2 {
+  font-size: 2rem; /* Font size for the heading */
+  margin: 10; /* Remove default margin */
+}
+
+.types-of-aids .aid-item {
+  width: 30%;
+  margin-bottom: 20px;
+  background-color: #fff; /* White background for each aid item */
+  padding: 15px; /* Padding around each aid item */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+  transition: transform 0.3s; /* Smooth transform transition */
+}
+
+.types-of-aids .aid-item:hover {
+  transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+.related-section {
+  margin-top: 40px;
+}
+
+.related-section h2 {
+  text-align: center; /* Center the heading text */
+  margin-bottom: 30px; /* Optional space below the heading */
+}
+
+.blog-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.blog-list .blog-item {
+  width: 30%;
+  background-color: #f1f1f1; /* Light grey background for blog items */
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  transition: background-color 0.3s, transform 0.3s; /* Transition for background and transform */
+}
+
+.blog-list .blog-item:hover {
+  background-color: #e0e0e0; /* Darker grey on hover */
+  transform: translateY(-5px); /* Slight lift on hover */
+}
+
+@media (max-width: 768px) {
+  .types-of-aids .aid-item,
+  .blog-list .blog-item {
+    width: 100%; /* Full width on smaller screens */
+  }
+
+  header h1 {
+    font-size: 1.5rem; /* Smaller font size for header on small screens */
+  }
+}
+
+#hero {
+  background: url('images/hquize.avif') no-repeat center center; /* Background image */
+  background-size: cover; /* Cover the whole section */
+  color: black; /* Text color */
+  padding: 60px 20px; /* Padding for the section */
+  text-align: center; /* Centered text */
+}
+
+.title-secondary-text {
+  font-size: 2.5rem; /* Larger font for the title */
+  margin-bottom: 20px; /* Spacing below the title */
+}
+
+.title-extra-text {
+  font-size: 1.25rem; /* Size of the descriptive text */
+  margin-bottom: 20px; /* Spacing below the paragraph */
+}
+
+.title-button .btn {
+  font-size: 1.2rem; /* Button font size */
+  padding: 10px 30px; /* Button padding */
+  background-color: #007bff; /* Bootstrap primary color */
+  border: none; /* No border */
+  border-radius: 5px; /* Rounded corners */
+  transition: background-color 0.3s; /* Smooth transition */
+}
+
+.title-button .btn:hover {
+  background-color: #0056b3; /* Darker shade on hover */
+}
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-content" style="display: flex; align-items: center; justify-content: space-between; padding: 0px;">
+      <!-- Adjustable logo aligned to the left -->
+      <img src="images/logo 5.svg" alt="Digital Audiometer Logo" style="height: 90px; width:auto; margin-right: 50px; margin-left: 40px;">
+
+
+      <h1>Explore different Hearing Aids</h1>
+      <nav>
+        <ul>
+          <li><a class="rechargeable" href="recharge.html">Rechargeable</a></li>
+          <li><a class="waterproof" href="waterproof.html">Waterproof</a></li>
+          <li><a class="bluetooth" href="bluetooth.html">Bluetooth</a></li>
+          <li><a class="batteries" href="batteries.html">Batteries</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="section-full-width page-hero headline-black">
+    <div class="container">
+        <div class="title-h2">
+            <h1 class="title-secondary-text">
+                Hear Better. Live Better.
+            </h1>
+            <p class="title-extra-text">
+                Stay connected, engaged, independent, and active with help from today’s most advanced hearing technology.
+            </p>
+            <p class="title-extra-text">
+                Unsure which hearing test is right for you? Our quick assessment can guide you in finding the best options tailored to your needs.
+            </p>
+            <div class="title-button">
+               <!-- <a href="quiz.html" title="Take a Quiz" class="btn btn-primary">Take a Quiz</a>-->
+                <button id="startQuiz" class="btn btn-primary">Start Quiz</button>
+
+         
+
+  <script src="script3.js"></script>
+            </div>
+        </div>
+    </div>
+</section>
+<br>
+
+</br>
+
+  <!-- Types of Hearing Aids Section -->
+  <section class="types-of-aids">
+    <div>
+      <h2>Types of Hearing Aids</h2>
+    </div>
+    <div class="aid-item">
+      <img src="images/in.jpg" alt="In the Ear" class="img-fluid"style="width: 150px; height: 100px;">
+      <p>In the Ear</p>
+    </div>
+    <div class="aid-item">
+      <img src="images/receiver.jpg" alt="Receiver in Canal" class="img-fluid"style="width: 150px; height: 100px;">
+      <p>Receiver in Canal</p>
+    </div>
+    <div class="aid-item">
+      <img src="images/behind.jpg" alt="Behind the Ear" class="img-fluid"style="width: 150px; height: 100px;">
+      <p>Behind the Ear</p>
+    </div>
+    <div class="aid-item">
+      <img src="images/invisible.jpg" alt="Invisible in Canal" class="img-fluid"style="width: 150px; height: 100px;">
+      <p>Invisible in Canal</p>
+    </div>
+    <div class="aid-item">
+      <img src="images/com.jpg" alt="Completely in Canal" class="img-fluid"style="width: 150px; height: 100px;">
+      <p>Completely in Canal</p>
+    </div>
+    <div class="aid-item">
+      <img src="images/full.jpg" alt="Full Shell" class="img-fluid"style="width: 150px; height: 100px;">
+      <p>Full Shell</p>
+    </div>
+  </section>
+  
+  <!-- Related Section and Hearing Aid Blogs -->
+  <section class="related-section">
+    <h2>Related Hearing Aid Blogs</h2>
+    <div class="container blog-list">
+      <div class="blog-item">
+        <h4>How to Choose the Right Hearing Aid</h4>
+        <p>Learn how to select the best hearing aid for your needs...</p>
+        <a href="https://www.mayoclinic.org/diseases-conditions/hearing-loss/in-depth/hearing-aids/art-20044116" target="_blank" rel="noopener noreferrer">Read more</a>
+
+      </div>
+      <div class="blog-item">
+        <h4>Benefits of Bluetooth Hearing Aids</h4>
+        <p>Discover how Bluetooth technology can improve your hearing experience...</p>
+        <a href="https://earsolutions.in/the-benefits-of-bluetooth-hearing-aids-connecting-to-the-world-of-sound/#:~:text=Bluetooth%20hearing%20aids%20enable%20you,you%20never%20miss%20a%20moment." target="_blank" rel="noopener noreferrer">Read more</a>
+    </div>
+      <div class="blog-item">
+        <h4>Rechargeable vs Battery-Powered Hearing Aids</h4>
+        <p>Weigh the pros and cons of rechargeable and battery-operated hearing aids...</p>
+        <a href="https://www.healthyhearing.com/report/52975-Pros-and-cons-of-hearing-aids-with-rechargeable-batteries" target="_blank" rel="noopener noreferrer">Read more</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS and custom JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function startQuiz() {
+      alert("Quiz functionality is not yet implemented.");
+    }
+
+
+    <div class="progress-bar">
+    <div class="progress-bar-fill" style="width: 50%;"></div>
+</div>
+
+
+
+    
+  </script>
+
+
+
+<script>
+  // Redirect to quiz page on button click
+  document.getElementById("startQuiz").addEventListener("click", function() {
+      window.location.href = "quiz.html"; // Redirect to the quiz page
+  });
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hearing Aid Batteries</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="h loss.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .category-slider, .battery-description {
+            display: block; /* Show sections by default */
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: lightgreen;
+        }
+        .adjustable-card {
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .live-container:hover {
+            transform: scale(1.05);
+        }
+
+        .adjustable-card img {
+            height: auto;
+            max-width: 50%;
+            object-fit: contain;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+        .card-body p {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 16px;
+            color: #333;
+        }
+        h5, h2, h3 {
+            font-size: 2rem;
+            color: #007bff;
+        }
+        h2, h3 {
+            font-family: 'Roboto', sans-serif;
+        }
+        .info-section {
+            padding: 30px;
+        }
+        .info-section img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+        .info-section p {
+            font-size: 20px;
+        }
+        .info-section ul {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+
+        .accordion-button {
+            font-size: 18px;
+        }
+        .accordion-body {
+            font-size: 16px;
+        }
+
+        .battery-section {
+            margin-top: 100px;
+            margin-bottom: 100px;
+        }
+    </style>
+</head>
+<body>
+    <body>
+        <header>
+            <div class="header-content" style="display: flex; align-items: center; justify-content: space-between; padding: 0px;">
+                <!-- Adjustable logo aligned to the left -->
+                <img src="logo 5.svg" alt="Digital Audiometer Logo" style="height: 100px; width:auto; margin-right: 90px; margin-left: 75px;">
+        
+                <!-- Navigation -->
+                <nav>
+                    <div class="nav-links">
+                        <ul style="display: flex; list-style-type: none; margin: 0; padding: 0;">
+                            <li><a class="home" href="home.html" style="padding: 0 15px; text-decoration: none;">Home</a></li>
+                            <li><a class="hearingaid" href="hearingaid.html" style="padding: 0 15px; text-decoration: none;">Hearing Aids</a></li>
+                            <li><a class="hearingloss" href="hloss.html" style="padding: 0 15px; text-decoration: none;">Hearing Loss</a></li>
+                            <li><a class="support" href="index.html" style="padding: 0 15px; text-decoration: none;">Support</a></li>
+                            <li><a class="FindProfessionals" href="indexnew.html" style="padding: 0 15px; text-decoration: none;">Doctor Appointments</a></li>
+                            <li><a class="AboutUs" href="about_us.html" style="padding: 0 15px; text-decoration: none;">About Us</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </header>
+    
+    <div class="container">
+        <!-- Battery Section: Description + Images + Buying Options -->
+        <div id="batterySection" class="battery-description category-slider">
+            <div class="mb-4">
+                <br>
+                
+            </br>
+                <h2 class="text-center">Choose the Right Hearing Aid Battery</h2>
+                <div class="row info-section">
+                    <div class="col-md-6">
+                        <img src="images/Hearing_Aid_Batteries2.jpg" alt="Hearing Aid Batteries" style="width: 600px; height: 250px;">
+                    </div>  
+                    <div class="col-md-6">
+                        <p>Hearing aid batteries come in different sizes and are universally color-coded for easy identification. The four common sizes are:</p>
+                        <ul>
+                            <li>Size 10 (Yellow) – Fits CIC and IIC models, lasts 3-7 days.</li>
+                            <li>Size 312 (Brown) – Fits ITC and mini BTE models, lasts 7-10 days.</li>
+                            <li>Size 13 (Orange) – Fits BTE and ITE models, lasts 10-14 days.</li>
+                            <li>Size 675 (Blue) – Fits power BTE models, lasts 14-22 days.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="row info-section">
+                    <div class="col-md-6 order-md-2">
+                        <img src="images/care.jpg" alt="Battery Care Image" style="width: 600px; height: 250px;">
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <h3>Maximizing Battery Life</h3>
+                        <p>To get the most out of your hearing aid batteries:</p>
+                        <ul>
+                            <li>Turn off your hearing aids when not in use.</li>
+                            <li>Remove the battery when not using your hearing aids for long periods.</li>
+                            <li>Avoid extreme temperatures to prevent draining battery life.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="row info-section">
+                    <div class="col-md-6">
+                        <img src="images/recharge.jpg" alt="Rechargeable Battery Image" style="width: 600px; height: 200px;">
+                    </div>
+                    <div class="col-md-6">
+                        <h3>Rechargeable Batteries</h3>
+                        <p>Many modern hearing aids use rechargeable batteries, offering the convenience of charging your hearing aids overnight instead of frequently changing batteries.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Battery Slider for Buying Options -->
+            <div id="batterySlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="15000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row text-center">
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Size 10 Battery</h5>
+                                    <img src="images/size101.webp" class="card-img-top" alt="Size 10 Battery">
+                                    <div class="card-body">
+                                        <p>Yellow-coded, for CIC and IIC models. Lasts up to 7 days.</p>
+                                        <a href="https://www.flipkart.com/resound-gn-size-10-hearing-aid-battery-2-packets-12-batteries-hearingaidbatteries-10no-12-stethoscope-case/p/itm57abd685bd162?pid=STAFSJ9P5QGXKG8W&lid=LSTSTAFSJ9P5QGXKG8WNGVF55&marketplace=FLIPKART&cmpid=content_stethoscope-accessory_8965229628_gmc" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Size 312 Battery</h5>
+                                    <img src="images/size312.jpg" class="card-img-top" alt="Size 312 Battery">
+                                    <div class="card-body">
+                                        <p>Brown-coded, for ITC and mini BTE models. Lasts up to 10 days.</p>
+                                        <a href="https://www.flipkart.com/widex-hearing-aid-battery-size-312-pack-6-batteries-1-strip-28001602000-stethoscope-case/p/itmc4f0e87c5f06a?pid=STAGBCSKHSKDHWHD&lid=LSTSTAGBCSKHSKDHWHDQBNE7J&marketplace=FLIPKART&cmpid=content_stethoscope-accessory_8965229628_gmc" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Size 13 Battery</h5>
+                                    <img src="images/size13.jpg" class="card-img-top" alt="Size 13 Battery">
+                                    <div class="card-body">
+                                        <p>Orange-coded, for BTE and ITE models. Lasts up to 14 days.</p>
+                                        <a href="https://www.flipkart.com/widex-hearing-aid-battery-size-13-2-packets-12-batteries-hearingaidbattery-size13-12battery-stethoscope-case/p/itm9f0a5ee12b894?pid=STAFSGMG6HWBP9HG&lid=LSTSTAFSGMG6HWBP9HGAI2LHX&marketplace=FLIPKART&q=size+13+hearing+aid+battery&store=hlc%2Fmly%2Fbvi%2F535&srno=s_1_1&otracker=search&otracker1=search&fm=organic&iid=6ac613f6-8773-4bd3-9f2d-237653403274.STAFSGMG6HWBP9HG.SEARCH&ppt=pp&ppn=pp&ssid=0ijvtcbb5s0000001728212455885&qH=10378a921f4763e7" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#batterySlider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#batterySlider" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="faq-section mt-5">
+            <h2 class="text-center">Frequently Asked Questions (FAQ)</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            How long do hearing aid batteries last?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            The lifespan of hearing aid batteries varies based on usage, type of hearing aid, and the battery size. Typically, they last between 3 to 22 days.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Can I use rechargeable batteries in my hearing aid?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Only if your hearing aids are designed to use rechargeable batteries. Always check the manufacturer’s guidelines.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            How should I store my hearing aid batteries?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Store batteries in a cool, dry place. Avoid storing them in extreme temperatures and humidity.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            How do I know when my hearing aid battery is low?
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Most hearing aids emit a warning sound when the battery is low. You may also notice a reduction in sound quality.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFive">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            Can I recycle hearing aid batteries?
+                        </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes, many hearing aid batteries can be recycled. Check with local recycling programs for proper disposal methods.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.min.js"></script>
+    <div class="footer mt-5">
+        <p>&copy; 2024  Audio Insights. All Rights Reserved.</p>
+        
+        <ul style="list-style-type: none; padding: 0;">
+            
+        </ul>
+    </div>
+</body>
+</html>

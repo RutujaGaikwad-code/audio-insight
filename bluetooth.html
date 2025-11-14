@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bluetooth Hearing Aids</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="h loss.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .category-slider, .bluetooth-description {
+            display: block; /* Show sections by default */
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: lightgreen;
+        }
+        .adjustable-card {
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex; /* Use flexbox to center items */
+            flex-direction: column; /* Stack children vertically */
+            align-items: center; /* Center children horizontally */
+        }
+    
+        .live-container:hover {
+            transform: scale(1.05);
+        }
+    
+        .adjustable-card img {
+            height: auto; /* Maintain aspect ratio */
+            max-width: 50%; /* Set max width to 50% of the card */
+            object-fit: contain; /* Ensure the entire image is visible */
+            margin-top: 15px; /* Spacing above the image */
+            margin-bottom: 15px; /* Optional: add spacing below the image */
+        }
+        .card-body p {
+            font-family: 'Open Sans', sans-serif; /* Effective and readable font for info text */
+            font-size: 16px;
+            color: #333; /* Darker font color for better contrast and readability */
+        }
+        h5, h2, h3 {
+            font-size: 2rem;
+            color: #007bff; /* Heading color changed to blue */
+        }
+        h2, h3 {
+            font-family: 'Roboto', sans-serif;
+        }
+        .info-section {
+            padding: 30px;
+        }
+        .info-section img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+        .info-section p {
+            font-size: 20px; /* Slightly larger font for main text */
+        }
+        .info-section ul {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+    
+        .accordion-button {
+            font-size: 18px; /* Adjust the button font size */
+        }
+        .accordion-body {
+            font-size: 16px; /* Adjust the body font size */
+        }
+    
+        /* Add space above the FAQ section */
+        .faq-section {
+            margin-top: 50px; /* Adjust this value as needed for spacing */
+        }
+    
+        /* Optional: To ensure no other unwanted spacing is present */
+        .bluetooth-section {
+            margin-bottom:  50x; /* Optional: Adjust if you want to control space below the Bluetooth section */
+        }
+    </style>
+</head>
+<body>
+    <body>
+        <header>
+            <div class="header-content" style="display: flex; align-items: center; justify-content: space-between; padding: 0px;">
+                <!-- Adjustable logo aligned to the left -->
+                <img src="logo 5.svg" alt="Digital Audiometer Logo" style="height: 100px; width:auto; margin-right: 90px; margin-left: 75px;">
+        
+                <!-- Navigation -->
+                <nav>
+                    <div class="nav-links">
+                        <ul style="display: flex; list-style-type: none; margin: 0; padding: 0;">
+                            <li><a class="home" href="home.html" style="padding: 0 15px; text-decoration: none;">Home</a></li>
+                            <li><a class="hearingaid" href="hearingaid.html" style="padding: 0 15px; text-decoration: none;">Hearing Aids</a></li>
+                            <li><a class="hearingloss" href="hloss.html" style="padding: 0 15px; text-decoration: none;">Hearing Loss</a></li>
+                            <li><a class="support" href="index.html" style="padding: 0 15px; text-decoration: none;">Support</a></li>
+                            <li><a class="FindProfessionals" href="indexnew.html" style="padding: 0 15px; text-decoration: none;">Doctor Appointments</a></li>
+                            <li><a class="AboutUs" href="about_us.html" style="padding: 0 15px; text-decoration: none;">About Us</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </header>
+    <div class="container">
+        <!-- Bluetooth Section: Description + Images + Buying Options -->
+        <div id="bluetoothSection" class="bluetooth-description category-slider">
+            <div class="mb-4">
+
+                <br>
+                
+                </br>
+                <h2 class="text-center">Easily Connect with Bluetooth Hearing Aids</h2>
+                <div class="row info-section">
+                    <div class="col-md-6">
+                        <img src="images/easilyconnect1.jpg" alt="Easily Connect Image">
+                    </div>  
+                    <div class="col-md-6">
+                        <p>Bluetooth hearing aids (or wireless hearing aids) are designed to easily connect to other Bluetooth-enabled technology such as smartphones, tablets, TVs, and other audio devices.* This gives you more control, ease, and options for your hearing aids than ever before:</p>
+                        <ul>
+                            <li>Receive calls to your hearing aids from your smartphone or tablet.</li>
+                            <li>Listen to TV at the volume you want using wireless accessories.</li>
+                            <li>Stream music to your hearing aids from your smartphone, tablet, or other device.</li>
+                            <li>Control your hearing aids, track your health.</li>
+                        </ul>
+                        <p><small>*Bluetooth connectivity may vary by device.</small></p>
+                    </div>
+                </div>
+        
+                <div class="row info-section">
+                    <div class="col-md-6 order-md-2">
+                        <img src="images/bluetooth-benefits.jpg" alt="Bluetooth Benefits Image">
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <h3>Bluetooth Benefits</h3>
+                        <p>Bluetooth hearing aids help you fully engage with your world:</p>
+                        <p>Personalize your hearing experience – streaming lets you hear audio your way, and privately.</p>
+                        <p>Stay connected with others by streaming phone calls, video chats, and more.</p>
+                        <p>Keep your brain fit through more engagement and activity, thanks to connectivity options.</p>
+                    </div>
+                </div>
+        
+                <div class="row info-section">
+                    <div class="col-md-6">
+                        <img src="images/bluetooth-accessories.jpg" alt="Bluetooth Accessories Image">
+                    </div>
+                    <div class="col-md-6">
+                        <h3>Bluetooth Accessories</h3>
+                        <p>Connecting to Bluetooth (wireless) accessories makes it easier to control your hearing aids, stream audio and hear others near you. These everyday essentials include:</p>
+                        <ul>
+                            <li>TV Streamers</li>
+                            <li>Table Microphones</li>
+                            <li>Remote Microphones</li>
+                            <li>Mini Remote Microphones</li>
+                            <li>Remotes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        
+            <!-- Bluetooth Slider for Buying Options -->
+            <div id="bluetoothSlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="15000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row text-center">
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Bluetooth BTE</h5>
+                                    <img src="images/blue3.jpg" class="card-img-top" alt="Bluetooth Hearing Aid 1">
+                                    <div class="card-body">
+                                        <p>These behind-the-ear hearing aids feature Bluetooth connectivity for seamless audio streaming.</p>
+                                        <a href="https://www.flipkart.com/balson-ag-7106-advanced-technology-rechargeable-digital-bte-hearing-aid-machine-deaf-auto-noise-cancellation-bluetooth-both-ear/p/itmca6668d76ff61?pid=HADGZNGJFCGN6HWG&lid=LSTHADGZNGJFCGN6HWGQDVFFB&marketplace=FLIPKART&q=bluetooth++hearing+aids&store=search.flipkart.com&srno=s_1_7&otracker=search&otracker1=search&fm=Search&iid=115ff81b-b4ba-4d1d-b4cc-6536b88d15f2.HADGZNGJFCGN6HWG.SEARCH&ppt=sp&ppn=sp&ssid=dbom0a04740000001728207340292&qH=3f6dc7bcac0ec261" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Bluetooth RIC</h5>
+                                    <img src="images/blue4.jpg" class="card-img-top" alt="Bluetooth Hearing Aid 2">
+                                    <div class="card-body">
+                                        <p>Receiver-in-canal hearing aids with Bluetooth for optimal sound quality and wireless control.</p>
+                                        <a href="https://www.amazon.in/Rechargeable-Programmable-Bluetooth-Cancellation-Multi-Core/dp/B0C3GSHLLL" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Bluetooth ITE</h5>
+                                    <img src="images/blue5.jpg" class="card-img-top" alt="Bluetooth Hearing Aid 3">
+                                    <div class="card-body">
+                                        <p>In-the-ear hearing aids with advanced Bluetooth connectivity for a modern listening experience.</p>
+                                        <a href="https://www.flipkart.com/aika-ak-63g1t-ai-based-finger-touch-digital-rechargeable-hearing-aid-auto-noise-cancellation-crystal-clear-phone-calls-listing-music-features-ite/p/itma91cc895a85ef?pid=HADGT4W8CZWVKG4W&lid=LSTHADGT4W8CZWVKG4WYX7BHA&marketplace=FLIPKART&q=bluetooth++hearing+aids&store=search.flipkart.com&srno=s_1_16&otracker=search&otracker1=search&fm=Search&iid=115ff81b-b4ba-4d1d-b4cc-6536b88d15f2.HADGT4W8CZWVKG4W.SEARCH&ppt=sp&ppn=sp&ssid=dbom0a04740000001728207340292&qH=3f6dc7bcac0ec261" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row text-center">
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Bluetooth CIC</h5>
+                                    <img src="images/blue6.jpg" class="card-img-top" alt="Bluetooth Hearing Aid 4">
+                                    <div class="card-body">
+                                        <p>Completely-in-canal hearing aids with Bluetooth technology for discreet listening.</p>
+                                        <a href="https://www.amazon.in/andrews-fully-charged-rechargeable-completely-wireless/dp/B0BZBF4CCZ" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Bluetooth ITC</h5>
+                                    <img src="images/blue7.jpg" class="card-img-top" alt="Bluetooth Hearing Aid 5">
+                                    <div class="card-body">
+                                        <p>In-the-canal hearing aids providing a blend of comfort and Bluetooth connectivity.</p>
+                                        <a href="https://www.amazon.in/andrews-fully-charged-rechargeable-completely-wireless/dp/B0BZBF4CCZ" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Bluetooth Combo</h5>
+                                    <img src="images/blue8.jpg" class="card-img-top" alt="Bluetooth Hearing Aid 6">
+                                    <div class="card-body">
+                                        <p>Combination hearing aids with Bluetooth for a comprehensive hearing solution.</p>
+                                        <a href="https://www.flipkart.com/philips-2010-a-2011-bluetooth-hearing-aid-combo-3-3/p/itm2950de233b74e?pid=HADG6U5HJFCPRER8&lid=LSTHADG6U5HJFCPRER8TPOW9T&marketplace=FLIPKART&q=bluetooth++hearing+aids&store=search.flipkart.com&srno=s_1_15&otracker=search&otracker1=search&fm=Search&iid=115ff81b-b4ba-4d1d-b4cc-6536b88d15f2.HADG6U5HJFCPRER8.SEARCH&ppt=sp&ppn=sp&ssid=dbom0a04740000001728207340292&qH=3f6dc7bcac0ec261" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#bluetoothSlider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#bluetoothSlider" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- FAQ Section -->
+        <div class="faq-section">
+            <h2 class="text-center">Frequently Asked Questions (FAQs)</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            What is a Bluetooth hearing aid?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            A Bluetooth hearing aid is a type of hearing aid that uses Bluetooth technology to connect wirelessly to smartphones, tablets, and other devices, allowing for streaming audio directly to the hearing aids.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            How do I connect my hearing aid to my smartphone?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            To connect your hearing aid to your smartphone, enable Bluetooth on your device, open the hearing aid app, and follow the pairing instructions provided by the manufacturer.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Can I use Bluetooth hearing aids with all smartphones?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Most Bluetooth hearing aids are compatible with both Android and iOS devices, but it's important to check the manufacturer's specifications to ensure compatibility with your specific smartphone model.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            Do Bluetooth hearing aids require charging?
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Many modern Bluetooth hearing aids are rechargeable, while others use disposable batteries. Check the specifications of your model to know how it is powered.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.min.js"></script>
+    <div class="footer mt-5">
+        <p>&copy; 2024  Audio Insights. All Rights Reserved.</p>
+        
+        <ul style="list-style-type: none; padding: 0;">
+            
+        </ul>
+    </div>
+</body>
+</html>

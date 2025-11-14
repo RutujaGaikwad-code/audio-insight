@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Hearing Aids</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles2.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .category-button {
+            margin: 0 10px;
+            cursor: pointer;
+            font-size: 18px;
+            text-decoration: none;
+            color: #007bff;
+        }
+        .category-slider {
+            display: none; /* Hide sliders by default */
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: lightgreen;
+        }
+        .adjustable-card {
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .live-container:hover {
+            transform: scale(1.05);
+        }
+        .adjustable-card img {
+            height: auto;
+            max-width: 100%;
+            object-fit: contain;
+            margin-top: 15px;
+        }
+        .card-body p {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 15px;
+            color: #555;
+        }
+        h5 {
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hearing Aids Section -->
+    <section class="hearing-aid-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Find the Best Hearing Aids</h2>
+            <p class="text-center mb-5">Explore rechargeable, waterproof, Bluetooth, and Batteries hearing aids for your unique needs!</p>
+    
+
+
+            
+            <!-- Category Navigation -->
+            <div class="text-center mb-4">
+                <a class="category-button btn btn-outline-primary mx-2" href="#" onclick="showSlider('rechargeableSlider')">Rechargeable</a>
+                
+            </div>
+
+            <!-- Rechargeable Category Slider -->
+            <div id="rechargeableSlider" class="carousel slide category-slider" data-bs-ride="carousel" data-bs-interval="15000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row text-center">
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Behind-The-Ear (BTE)</h5>
+                                    <img src="aid5.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 1">
+                                    <div class="card-body">
+                                        <p>Durable hearing aids for all levels of hearing loss. Bluetooth and rechargeable features included.</p>
+                                        <a href="https://www.flipkart.com/balson-16-channels-digital-rechargeable-bte-hearing-aid-machine-old-age-seniors-tinnitus-noiser-active-noise-reduction-4-mode-behind-ear/p/itm759c6ef6cba55" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Receiver-In-Canal (RIC)</h5>
+                                    <img src="aid3.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 2">
+                                    <div class="card-body">
+                                        <p>Comfortable with clear sound and rechargeable options, ideal for mild to severe hearing loss.</p>
+                                        <a href="https://www.flipkart.com/fastwell-f30-premium-rechargeable-hearing-aid-famous-sound-behind-ear-black-bte/p/itm04ad97d6de767" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">In-The-Ear (ITE)</h5>
+                                    <img src="aid4.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 3">
+                                    <div class="card-body">
+                                        <p>Discreet, easy-to-handle, and powerful. Perfect for mild to severe hearing loss.</p>
+                                        <a href="https://www.flipkart.com/hrh-axon-k-50-hearing-aids-ear-aid-sounds-amplifier-mini-rechargeable-invisible-k-55/p/itma73222c74d907?pid=HADGA5DYKZWKBC7E&lid=LSTHADGA5DYKZWKBC7ECYMKY0&marketplace=FLIPKART&q=In-The-Ear+rechargeble+hearing+aid&store=zlw%2Fnyl%2Fbvv&srno=s_1_6&otracker=search&otracker1=search&fm=organic&iid=84d64da1-6aa8-46bb-8dd8-56102efb10e6.HADGA5DYKZWKBC7E.SEARCH&ppt=pp&ppn=pp&ssid=wp6g7cgb7k0000001728153369682&qH=74826a9d279834c3" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="carousel-item">
+                        <div class="row text-center">
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Invisible (IIC)</h5>
+                                    <img src="aid6.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 4">
+                                    <div class="card-body">
+                                        <p class="card-text">"Invisible (IIC) hearing aids offer discreet yet powerful hearing solutions. Designed to fit deep within the ear canal, they provide clear sound and comfort, making hearing enhancement virtually unnoticeable."</p>
+                                        <a href="https://www.flipkart.com/aika-invisible-smallest-mini-cic-model-sound-enhancement-amplifier-auto-noise-reduction-battery-pack-1-beige-one-ear-hearing-aid/p/itmffc8abb12f2cd?pid=HADH2FUUGEECSTUJ&lid=LSTHADH2FUUGEECSTUJAQVSLH&marketplace=FLIPKART&q=invisible+hearing+aid&store=zlw%2Fnyl%2Fbvv&srno=s_1_2&otracker=AS_QueryStore_OrganicAutoSuggest_1_17_sc_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_1_17_sc_na_na&fm=Search&iid=en_t1Q3q0DO9qoj46GdkvgUpuRB_IJwAsMKR7ZE22i6R09hhTsxhEjf9N24kKGIB4sfwl3efociHUuWwCdrkzt9wQ%3D%3D&ppt=sp&ppn=sp&ssid=y63lfp2ytc0000001728137399399&qH=67dbe83a5a9784c2" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">Completely-In-Canal (CIC)</h5>
+                                    <img src="aid8.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 5">
+                                    <div class="card-body">
+                                        <p class="card-text">Completely-In-Canal (CIC) hearing aids are designed for subtlety and performance. They sit entirely within the ear canal, offering both a discreet appearance and exceptional sound quality for a seamless listening experience.</p>
+                                        <a href="https://www.flipkart.com/auditech-superior-sound-enhancement-micro-188-completely-canal-hearing-aid/p/itmff170d26d6dc4?pid=HADHYVWCWXF9CKGF&lid=LSTHADHYVWCWXF9CKGFBSFUWG&marketplace=FLIPKART&q=Completely-In-Canal+%28CIC%29+hearing+aids&store=zlw%2Fnyl%2Fbvv&srno=s_1_6&otracker=search&otracker1=search&fm=search-autosuggest&iid=164d4592-75ba-43b2-8688-a82031c927d7.HADHYVWCWXF9CKGF.SEARCH&ppt=sp&ppn=sp&ssid=kob3wz2kf40000001728137951403&qH=b081690f665f5289" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card adjustable-card live-container">
+                                    <h5 class="card-header">In-The-Canal (ITC)</h5>
+                                    <img src="aid9.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 6">
+                                    <div class="card-body">
+                                        <p class="card-text">In-The-Canal (ITC) hearing aids provide a balanced blend of discretion and functionality. Custom-fit to sit partially in the ear canal, they offer enhanced sound clarity while remaining comfortable and easy to handle.</p>
+                                        <a href="https://www.flipkart.com/dishan-axon-k-86-mini-sound-enhancement-amplifier-invisible-smallest-cic-model-sound-completely-canal-hearing-aid/p/itmac12f23d73895?pid=HADGFF7HMG2WGWHT&lid=LSTHADGFF7HMG2WGWHTZACSZW&marketplace=FLIPKART&q=In-The-Canal+%28ITC%29+hearing+aid&store=zlw%2Fnyl%2Fbvv&srno=s_1_2&otracker=search&otracker1=search&fm=Search&iid=en__2HmSRPwJrEvh6CXI0TCjrX7QUgHsDXGkKX03XXZwZFGyE4INxVhIHq56UTndLdmljr9FyB0VqATP7r0c-dzOQ%3D%3D&ppt=sp&ppn=sp&ssid=lflg9w19qo0000001728138427699&qH=40488611b4746961" target="_blank" class="btn btn-primary">Buy Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Carousel controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#rechargeableSlider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#rechargeableSlider" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+    
+                <!-- Carousel indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#rechargeableSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#rechargeableSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                </div>
+            </div>
+        </div>
+   
+
+ 
+
+    
+          
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showSlider(sliderId) {
+            // Hide all sliders
+            const sliders = document.querySelectorAll('.category-slider');
+            sliders.forEach(slider => {
+                slider.style.display = 'none';
+            });
+
+            // Show the selected slider
+            document.getElementById(sliderId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>

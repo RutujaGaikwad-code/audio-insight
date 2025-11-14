@@ -1,0 +1,207 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  h1, h2, h3 {
+    color: #333;
+  }
+  
+  p {
+    line-height: 1.6;
+  }
+  
+  header {
+    background-color: #0288d1;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+  }
+  
+  main {
+    padding: 20px;
+  }
+  
+  section {
+    margin-bottom: 40px;
+  }
+  
+  /* Intro Section */
+  .intro {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    gap: 20px;
+  }
+  
+  .text-content, .image-content {
+    flex: 1;
+    padding-right: 20px;
+  }
+  
+  .image-content img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  .responsive-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+@media (max-width: 768px) {
+  .content-section {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .text-content, .image-content {
+      padding: 0;
+  }
+}
+
+  /* Cards Section */
+  .cards-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .card {
+    flex: 1;
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+
+  .card:hover{
+    transform: scale(1.04);
+  }
+  
+  .card h3 {
+    color: #0288d1;
+  }
+  
+  /* Hearing Test Section */
+  .hearing-test {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    gap: 20px;
+  }
+  
+  .test-text, .test-image {
+    flex: 1;
+    padding-right: 20px;
+  }
+  
+  .test-image img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  .responsive-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+  
+button {
+  background-color: #0288d1;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0277bd;
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .content-section {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .text-content, .image-content {
+      padding: 0;
+  }
+}
+  
+/* Impact Section */
+.impact-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.impact-section .text-content {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.impact-section .image-content {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0; /* Ensures alignment with text */
+}
+
+
+  
+  /* Treatment Section */
+  .treatment-section {
+    text-align: center;
+  }
+  
+  .reasons ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .reasons ul li {
+    background-color: #f1f1f1;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .intro, .hearing-test {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .cards-section {
+      flex-direction: column;
+    }
+  }
+  

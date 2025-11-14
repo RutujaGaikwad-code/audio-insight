@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Portal</title>
+    <link rel="stylesheet" href="doctorLayout.css">
+    <link rel="stylesheet" href="doctorNav.css">
+    <link rel="stylesheet" href="st.css">
+</head>
+
+<body>
+<div class="main_container" id="home">
+
+    <div class="hero">
+        <div class="form-box">
+            <div class="button-box">
+                <div>
+                    <h2><center>Doctor Login</center></h2>
+                </div>
+            </div>
+            <form id="login" class="input-group" action="doctor_validation.php" method="post">
+                <input type="email" name="doctor_email" id="doctor_email" class="input-field" placeholder="User Id" required> 
+                <input type="password" name="doctor_password" id="doctor_password" class="input-field" placeholder="Enter Password" required>
+              
+                
+                <button type="submit" class="submit-btn bb1"><b>Login</b></button>
+            </form>
+        </div>
+    </div>
+
+</div>
+</body>
+
+</html>

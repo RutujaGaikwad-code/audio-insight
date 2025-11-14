@@ -1,0 +1,100 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.header-section {
+    background-color: #00457c;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Adjusts spacing on desktop */
+    width: 100%;
+    flex-wrap: wrap; /* Ensures content wraps properly on smaller screens */
+}
+.section-title{
+    color: #00457c;
+}
+
+.logo {
+    max-height: 100px; /* Adjust the size for mobile */
+}
+
+h1 {
+    flex-grow: 1;
+    text-align: center;
+    margin: 0;
+    font-size: 28px; /* Adjust size for better visibility */
+}
+
+.data {
+    margin: 20px;
+}
+
+.footer {
+    background-color: #00457c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid #0056b3;
+}
+
+.footer ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Media Queries for Mobile */
+@media (max-width: 768px) {
+    .header-section {
+        flex-direction: column; /* Stack logo and title on small screens */
+        align-items: center; /* Center align content in mobile view */
+        padding: 10px;
+    }
+
+    .logo {
+        max-height: 80px; /* Smaller logo for mobile */
+        margin-bottom: 10px; /* Add spacing between logo and title */
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 24px; /* Adjust font size for mobile */
+    }
+}
+
+header {
+    background-color: #003366; /* Dark blue background */
+    color: #fff; /* White text color */
+    padding: 20px 10px; /* Reduced padding for better responsiveness */
+    text-align: center;
+    font-size: 1.2rem; /* Adjusted font size */
+  }
+  
+  header h1 {
+    margin-bottom: 500px;
+    font-size: 2rem; /* Larger font size for the main title */
+  }
+  
+  .header-content nav ul {
+    list-style-type: none; /* Remove default list style */
+    padding: 0; /* Remove default padding */
+  }
+  
+  .header-content nav ul li {
+    display: inline; /* Horizontal layout for nav items */
+    margin-right: 20px; /* Spacing between items */
+  }
+  
+  .header-content nav ul li a {
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    transition: background-color 0.3s; /* Smooth background color transition */
+  }
+  
+  .header-content nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.3); /* Light hover effect */
+  }

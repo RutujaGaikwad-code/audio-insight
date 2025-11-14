@@ -1,0 +1,123 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6; /* Improved line height for readability */
+}
+
+.header-section {
+    background: linear-gradient(135deg, #003d66, #00457c); /* Gradient background */
+    color: white;
+    padding: 20px; /* Increased padding for better spacing */
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    border-radius: 8px; /* Rounded corners */
+}
+
+.logo {
+    max-height: 100px; 
+    margin-right: 20px; /* Added space between logo and title */
+}
+
+h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 28px; /* Larger font size for visibility */
+    font-weight: 600; /* Bold font for emphasis */
+    flex-grow: 1; 
+}
+
+.subtitle {
+    text-align: center; 
+    margin: 10px 0 0; 
+    font-size: 18px; /* Slightly larger font size */
+    width: 100%; 
+    opacity: 0.9; /* Slightly transparent for a softer look */
+}
+
+.data {
+    margin: 20px;
+}
+
+.card {
+    border: 1px solid #ccc; /* Border for cards */
+    border-radius: 15px; /* Rounded corners for cards */
+    background-color: #fff; /* White background for cards */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    transition: transform 0.3s, box-shadow 0.3s; /* Smooth transition */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2); /* Deeper shadow on hover */
+}
+
+.footer {
+    background-color: #00457c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid #0056b3; 
+}
+
+.footer ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Button Styles */
+.btn-primary {
+    border-radius: 25px; 
+    background-color: #0056b3; /* Button color */
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none; /* Remove underline */
+    display: inline-block; /* Allow padding */
+    transition: background-color 0.3s, transform 0.3s; /* Smooth transition */
+}
+
+.btn-primary:hover {
+    background-color: #00457c; /* Darker on hover */
+    transform: scale(1.05); /* Scale effect */
+}
+/* Set rectangular dimensions for the FAQ cards */
+#frequently-asked-questions .card {
+    width: 100%;           /* Full width of the column */
+    height: 100px;         /* Adjust the height to make it rectangular */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Media Queries for Mobile */
+@media (max-width: 768px) {
+    .header-section {
+        flex-direction: column; 
+        align-items: center; 
+        padding: 10px;
+    }
+
+    .logo {
+        max-height: 80px; 
+        margin-bottom: 10px; 
+    }
+
+    h1 {
+        font-size: 24px; /* Adjust font size for mobile */
+    }
+
+    .subtitle {
+        font-size: 16px; /* Smaller font size for mobile */
+    }
+
+    .card {
+        margin: 10px 0; /* Margin for card stacking */
+    }
+    #frequently-asked-questions .card {
+        height: 150px; /* Adjusted height for smaller screens */
+    }
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audiometer Feedback</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('purple6.jpg');
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            background: lightcyan;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .feedback-card {
+            margin: 10px;
+            padding: 20px;
+            background: lightcyan;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input[type="text"], input[type="email"], textarea, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: lavenderblush;
+            color: #000000;
+        }
+
+        button {
+            background-color: lightgreen;
+            color: #202124;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #7aa3e8;
+        }
+
+        .login-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="feedback-card">
+            <h2>Audiometer Feedback Form</h2>
+            <p>We value your feedback on our digital audiometer. Please share your thoughts with us.</p>
+            <form action="feedback.php" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                
+                <label for="usability">How would you rate the usability of the audiometer?</label>
+                <select id="usability" name="usability" required>
+                    <option value="1">1 - Very Difficult</option>
+                    <option value="2">2 - Difficult</option>
+                    <option value="3">3 - Neutral</option>
+                    <option value="4">4 - Easy</option>
+                    <option value="5">5 - Very Easy</option>
+                </select>
+
+                <label for="features">What features did you find most useful?</label>
+                <select id="features" name="features" required>
+                    <option value="ease_of_use">Ease of Use</option>
+                    <option value="accuracy">Accuracy</option>
+                    <option value="interface">Interface</option>
+                    <option value="speed">Speed</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="improvements">What improvements would you suggest?</label>
+                <textarea id="improvements" name="feedback" rows="2" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <div class="login-link">
+            <a href="home.html">Return to Home</a>
+        </div>
+    </div>
+</body>
+</html>

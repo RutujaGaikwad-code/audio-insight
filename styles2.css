@@ -1,0 +1,28 @@
+.container-fluid {
+    padding: 20px; /* Optional: Adjust padding for overall container */
+}
+
+.carousel-inner {
+    padding: 20px; /* Space around the carousel items */
+}
+
+.adjustable-card {
+    height: 100%; /* Makes sure all cards have the same height */
+    display: flex;
+    flex-direction: column; /* Allows content to be stacked vertically */
+    justify-content: space-between; /* Ensures the body and footer are spaced evenly */
+}
+
+.card-header {
+    background-color: #f8f9fa; /* Optional: change background color of card header */
+    text-align: center; /* Center the text */
+}
+
+.card-img-top {
+    max-height: 200px; /* Set a maximum height for images */
+    object-fit: cover; /* Ensure images cover the card without distortion */
+}
+
+.card-body {
+    flex-grow: 1; /* Allow the card body to grow and fill the space */
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Audiometer Homepage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content" style="display: flex; align-items: center; justify-content: space-between; padding: 0px;">
+            <!-- Adjustable logo aligned to the left -->
+            <img src="images/logo 5.svg" alt="Digital Audiometer Logo" style="height: 100px; width:auto; margin-right: 90px; margin-left: 75px;">
+    
+            <!-- Navigation -->
+            <nav>
+                <div class="nav-links">
+                    <ul style="display: flex; list-style-type: none; margin: 0; padding: 0;">
+                        <li><a class="hearingaid" href="home.html" style="padding: 0 15px; text-decoration: none;">Home</a></li>
+                     
+                        <li><a class="hearingaid" href="hearingaid.html" style="padding: 0 15px; text-decoration: none;">Hearing Aids</a></li>
+                        <li><a class="hearingloss" href="hloss.html" style="padding: 0 15px; text-decoration: none;">Hearing Loss</a></li>
+                        <li><a class="support" href="index.html" style="padding: 0 15px; text-decoration: none;">Support</a></li>
+                        <li><a class="FindProfessionals" href="indexnew.html" style="padding: 0 15px; text-decoration: none;">Doctor Appointments</a></li>
+                        <li><a class="AboutUs" href="about_us.html" style="padding: 0 15px; text-decoration: none;">About Us</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    
+    <!-- Hero Section -->
+
+
+    <section id="hero" class="section-full-width page-hero headline-black">
+        <div class="container">
+            <div class="title-h2">
+                <h1 class="title-secondary-text">
+                    Hear better. Live better.
+                </h1>
+                <p class="title-extra-text">
+                    Stay connected, engaged, independent, and active with help from today’s most advanced hearing technology.
+                </p>
+                <div class="title-button">
+                    <a href="htest.html" title="Learn more about hearing aids" target="" class="btn btn-primary">Take a Hearing Test</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+
+    <section id="latest-news-title" class="container news-title-section">
+        <h2>Latest News</h2>
+    </section>
+
+ 
+<main>
+    <div class="cards-container container flex" id="cards-container">
+        <!-- News cards will be injected here -->
+    </div>
+</main>
+
+<template id="template-news-card">
+    <div class="card">
+        <div class="card-header">
+            <img src="https://via.placeholder.com/400x200" alt="news-image" id="news-img">
+        </div>
+        <div class="card-content">
+            <h3 id="news-title">This is the Title</h3>
+            <h6 class="news-source" id="news-source">End Gadget 26/08/2023</h6>
+            <p class="news-desc" id="news-desc">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae saepe quis voluptatum quisquam vitae doloremque facilis molestias quae ratione cumque!</p>
+        </div>
+    </div>
+</template>
+
+<script src="script.js"></script>
+    <footer>
+        <p>&copy; 2024 Audio Insight. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

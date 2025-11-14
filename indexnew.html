@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment Scheduler</title>
+    <link rel="stylesheet" href="stylesd.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Book an Appointment</h1>
+
+        <form action="book_appointment.php" method="POST">
+            <!-- Patient's Name -->
+            <label for="patientName">Name:</label>
+            <input type="text" id="patientName" name="patientName" placeholder="Enter your name" required>
+
+            <!-- Patient's Email -->
+            <label for="patientEmail">Email:</label>
+            <input type="email" id="patientEmail" name="patientEmail" placeholder="Enter your email" required>
+
+            <!-- Patient's Phone Number -->
+            <label for="patientPhone">Phone No.:</label>
+            <input type="tel" id="patientPhone" name="patientPhone" placeholder="Enter your phone number" required>
+
+            <!-- Doctor Selection -->
+            <label for="doctor">Select Doctor:</label>
+            <select id="doctor" name="doctor">
+                <option value="Dr. Aarav Gupta">Dr. Aarav Gupta</option>
+                <option value="Dr. Meera Srinivasan">Dr. Meera Srinivasan</option>
+                <option value="Dr. Priya Nair">Dr. Priya Nair</option>
+            </select>
+
+            <!-- Date and Time Picker -->
+            <label for="appointmentDate">Select Date:</label>
+            <input type="date" id="appointmentDate" name="appointmentDate" required>
+
+            <label for="appointmentTime">Select Time:</label>
+            <input type="time" id="appointmentTime" name="appointmentTime" required>
+
+            <!-- Submit Button -->
+            <button type="submit">Book Appointment</button>
+        </form>
+        
+        <!-- Confirmation Message -->
+        <p id="confirmationMessage"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

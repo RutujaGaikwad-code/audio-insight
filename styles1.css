@@ -1,0 +1,97 @@
+/* General Page Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Header Styles */
+header {
+    background-color: #003366;
+    color: #fff;
+}
+
+.navbar {
+    padding: 20px 5px; /* Adjusted padding for better responsiveness */
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px; /* Reduced margin for better responsiveness */
+    font-size: 1 rem; /* Adjusted font size */
+}
+
+.navbar-nav .nav-link:hover {
+    text-decoration: underline;
+    color: #ddd;
+}
+
+/* Hero Section */
+.hero-section {
+    background: url('hearing_problem.jpg') no-repeat center center/cover;
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(191, 21, 21);
+}
+
+/* About Us Image */
+.about-us img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Features Icons */
+.features .card i,
+.project-goals .card i {
+    margin-bottom: 10px;
+}
+
+/* Testimonials Styling */
+.testimonials .card {
+    border: none;
+    background-color: #d17d2e;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #003366;
+    color: #fff;
+    padding: 20px 0; /* Adjust padding as needed */
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar-nav {
+        text-align: center;
+    }
+    .hero-section {
+        min-height: 30vh;
+    }
+    .navbar-nav .nav-link {
+        margin: 10px 0;
+        font-size: 0.9rem;
+    }
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar-nav .nav-link {
+        font-size: 0.8rem;
+    }
+    .navbar-brand {
+        font-size: 1rem;
+    }
+}

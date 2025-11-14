@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hearing Health Blog & Videos</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* Page Header */
+        header {
+            background-color: #003366;
+            color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header .header-title {
+            font-size: 1.8rem;
+            color: #fff; /* Set the title text color to white */
+            margin-left: 20px;
+        }
+
+        .header-content img {
+            height: 80px;
+            width: auto;
+            margin-right: 50px;
+            margin-left: 20px;
+        }
+
+        /* Navigation Links */
+        .nav-links ul {
+            display: flex;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            color: #fff; /* Set link color to white */
+            padding: 0 10px;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: #f0e68c; /* Optional hover color for contrast */
+        }
+
+        /* Main Content */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .section {
+            flex: 1 1 45%;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Blog Section */
+        .blog h2, .videos h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #003366;
+        }
+
+        .blog-post h3 {
+            font-size: 1.4rem;
+            color: #0056b3;
+            margin-bottom: 5px;
+        }
+
+        .blog-post p {
+            font-size: 1rem;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        /* Video Section */
+        .video {
+            margin-bottom: 20px;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .video iframe {
+            width: 100%;
+            height: 250px;
+            border: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .section {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="header-content" style="display: flex; align-items: center;">
+            <img src="logo 5.svg" alt="Digital Audiometer Logo">
+            <h1 class="header-title">Hearing Health Blog</h1>
+        </div>
+
+        <!-- Navigation -->
+        <nav>
+            <div class="nav-links">
+                <ul>
+                    <li><a class="hearingaid" href="hearingaid.html">Hearing Aids</a></li>
+                    <li><a class="hearingloss" href="HearingLoss.html">Hearing Loss</a></li>
+                    <li><a class="awareness" href="index.html">Support</a></li>
+                    <li><a class="FindProfessionals" href="indexnew.html">Doctor Appointments</a></li>
+                    <li><a class="AboutUs" href="about_us.html">About Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Blog Section -->
+        <section class="section blog">
+            <h2>Hearing Health Blog</h2>
+            <div class="blog-post">
+                <h3>Understanding Hearing Loss</h3>
+                <p>Hearing loss can affect people of all ages. Learn about the different types, causes, and preventive measures you can take to protect your hearing.</p>
+                <a href="https://www.resound.com/en-in/hearing-loss/understanding" target="_blank">Read more</a>
+            </div>
+            <div class="blog-post">
+                <h3>Top Tips for Healthy Hearing</h3>
+                <p>Discover practical tips and lifestyle changes that can help maintain your hearing health over the years.</p>
+                <a href="https://hearingwell.ca/tips-for-maintaining-good-hearing-health/" target="_blank">Read more</a>
+            </div>
+            <div class="blog-post">
+                <h3>How Hearing Aids Work</h3>
+                <p>Hearing aids are a popular solution for those with hearing loss. Learn about how they work and the benefits they offer.</p>
+                <a href="https://my.clevelandclinic.org/health/treatments/24756-hearing-aids" target="_blank">Read more</a>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section videos">
+            <h2>Hearing Health Videos</h2>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/PM4WSBZanQQ" title="YouTube video on Understanding Hearing Loss" allowfullscreen></iframe>
+            </div>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/fOMBzdzh6tQ" title="YouTube video on Protecting Your Hearing" allowfullscreen></iframe>
+            </div>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/UBZdJR5zEBk" title="YouTube video on How Hearing Aids Work" allowfullscreen></iframe>
+            </div>
+        </section>
+    </div>
+    
+    <div class="footer mt-5">
+        <p>&copy; 2024 Your Company. All Rights Reserved.</p>
+        <p>For any further query contact our Project Team:</p>
+    </div>
+
+</body>
+</html>

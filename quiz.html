@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hearing Aid Quiz</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hearing Aid Quiz</h1>
+        <form id="hearingQuiz">
+            <div class="question">
+                <p>1. Do you currently wear hearing aids?</p>
+                <label><input type="radio" name="wear_aids" value="yes"> Yes</label>
+                <label><input type="radio" name="wear_aids" value="no"> No</label>
+            </div>
+
+            <div class="question">
+                <p>2. Do you frequently engage in activities where your hearing aid may get wet (e.g., swimming, rainy conditions)?</p>
+                <label><input type="radio" name="waterproof_need" value="yes"> Yes</label>
+                <label><input type="radio" name="waterproof_need" value="no"> No</label>
+            </div>
+
+            <div class="question">
+                <p>3. What is your biggest concern about buying hearing aids?</p>
+                <label><input type="radio" name="concern" value="visibility"> The ability of others to see it</label>
+                <label><input type="radio" name="concern" value="cost"> The cost</label>
+                <label><input type="radio" name="concern" value="operation"> They will be too hard to operate</label>
+                <label><input type="radio" name="concern" value="performance"> They won't work well</label>
+                <label><input type="radio" name="concern" value="battery"> Battery issues</label>
+                <label><input type="radio" name="concern" value="no_concern"> No concerns</label>
+            </div>
+
+            <div class="question">
+                <p>4. Do you frequently use your smartphone for tasks such as listening to music or watching videos?</p>
+                <label><input type="radio" name="bluetooth_need" value="yes"> Yes</label>
+                <label><input type="radio" name="bluetooth_need" value="no"> No</label>
+            </div>
+
+            <div class="question">
+                <p>5. Do you have difficulty using small buttons or controls?</p>
+                <label><input type="radio" name="small_buttons" value="yes"> Yes</label>
+                <label><input type="radio" name="small_buttons" value="no"> No</label>
+            </div>
+
+            <div class="question">
+                <p>6. Would you prefer to use rechargeable hearing aids over those that use disposable batteries?</p>
+                <label><input type="radio" name="rechargeable_need" value="yes"> Yes</label>
+                <label><input type="radio" name="rechargeable_need" value="no"> No</label>
+            </div>
+
+            <div class="question">
+                <p>7. What type of living environment do you have (Check all that apply)?</p>
+                <label><input type="checkbox" name="hazards" value="wet_floors"> Wet floors</label>
+                <label><input type="checkbox" name="hazards" value="stairs"> Stairs</label>
+                <label><input type="checkbox" name="hazards" value="dim_lighting"> Dim lighting</label>
+                <label><input type="checkbox" name="hazards" value="uneven_floors"> Uneven floors</label>
+            </div>
+
+
+            <div class="question">
+                <p>8. What kind of hearing aid would you prefer?</p>
+                <label><input type="radio" name="aid_type" value="behind_the_ear"> Behind the Ear (BTE)</label>
+                <label><input type="radio" name="aid_type" value="in_the_canal"> In the Canal (ITC)</label>
+                <label><input type="radio" name="aid_type" value="completely_in_canal"> Completely in the Canal (CIC)</label>
+                <label><input type="radio" name="aid_type" value="invisible"> Invisible</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+
+        <div id="result" style="display:none;">
+            <h3>Your Suggested Hearing Aid</h3>
+            <p id="suggestedAid"></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("hearingQuiz").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            let features = [];
+            let type = "";
+
+            const answers = new FormData(event.target);
+
+            // Analyze features: Rechargeable, Waterproof, Bluetooth
+            if (answers.get("rechargeable_need") === "yes") {
+                features.push("Rechargeable");
+            }
+
+            if (answers.get("waterproof_need") === "yes") {
+                features.push("Waterproof");
+            }
+
+            if (answers.get("bluetooth_need") === "yes") {
+                features.push("Bluetooth-enabled");
+            }
+
+            // Analyze type: Behind the Ear (BTE), In the Canal (ITC), etc.
+            if (answers.get("aid_type")) {
+                type = answers.get("aid_type").replace(/_/g, " ").toUpperCase();
+            }
+
+            const result = document.getElementById("result");
+            const suggestedAid = document.getElementById("suggestedAid");
+
+            // Display the result
+            if (features.length > 0 && type) {
+                suggestedAid.innerText = `${features.join(", ")} Hearing Aid: ${type}`;
+            } else if (features.length > 0) {
+                suggestedAid.innerText = `${features.join(", ")} Hearing Aid`;
+            } else if (type) {
+                suggestedAid.innerText = `Hearing Aid Type: ${type}`;
+            } else {
+                suggestedAid.innerText = "No specific recommendation. Please answer more questions.";
+            }
+
+            result.style.display = "block";
+        });
+    </script>
+</body>
+</html>

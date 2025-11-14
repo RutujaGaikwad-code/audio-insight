@@ -1,0 +1,268 @@
+/* Reset some basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #003366; /* Dark blue background */
+    color: #fff; /* White text color */
+    padding: 20px 10px; /* Reduced padding for better responsiveness */
+    text-align: center;
+    font-size: 1.2rem; /* Adjusted font size */
+  }
+  
+  header h1 {
+    margin-bottom: 500px;
+    font-size: 2rem; /* Larger font size for the main title */
+  }
+  
+  .header-content nav ul {
+    list-style-type: none; /* Remove default list style */
+    padding: 0; /* Remove default padding */
+  }
+  
+  .header-content nav ul li {
+    display: inline; /* Horizontal layout for nav items */
+    margin-right: 20px; /* Spacing between items */
+  }
+  
+  .header-content nav ul li a {
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    transition: background-color 0.3s; /* Smooth background color transition */
+  }
+  
+  .header-content nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.3); /* Light hover effect */
+  }
+
+/* Hero Section with Background Image */
+#hero {
+    position: relative;
+    background: url('hearing_problem6.jpg') no-repeat center center/cover;
+    color: #fff;
+    padding: 125px 10px; /* Adjusted padding for responsiveness */
+    text-align: center;
+    min-height: 300px; /* Adjusted min-height */
+}
+
+#hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+#hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.title-secondary-text {
+    font-size: 2rem; /* Adjusted font size */
+    margin-bottom: 20px; /* Reduced margin */
+}
+
+.title-extra-text {
+    font-size: 1rem; /* Adjusted font size */
+    margin-bottom: 20px; /* Reduced margin */
+}
+
+.title-button .btn {
+    padding: 10px 20px; /* Adjusted padding */
+    font-size: 1rem; /* Adjusted font size */
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.title-button .btn:hover {
+    background-color: #0056b3;
+}
+
+/* News Title Centered */
+.news-title-section {
+    text-align: center;
+    margin-top: 50px; /* Reduced margin */
+}
+
+.news-title-section h2 {
+    font-size: 2.5rem; /* Adjusted font size */
+    font-weight: bold;
+    padding: 0px; /* Reduced padding */
+}
+
+/* News Cards */
+/* General Styles for the Container and Cards */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Added gap for spacing between cards */
+    justify-content: center; /* Center cards horizontally */
+    padding: 20px; /* Added padding around container */
+}
+
+/* Styles for Individual Cards */
+.card {
+    width: calc(33.33% - 20px); /* Three cards per row with gap adjustment */
+    min-height: 400px;
+    box-shadow: 0 0 4px #d4ecff;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #fff;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 1px 1px 8px #d4ecff;
+    background-color: #f9fdff;
+    transform: translateY(-2px);
+}
+
+.card-header img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 12px;
+}
+
+.news-source {
+    margin-block: 12px;
+}
+
+/* Responsive Styles for Smaller Screens */
+@media (max-width: 768px) {
+    .card {
+        width: calc(50% - 20px); /* Two cards per row */
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: calc(100% - 20px); /* One card per row */
+    }
+}
+
+/* Footer */
+footer {
+    background-color: #002244;
+    color: white;
+    text-align: center;
+    padding: 50px 10px; /* Reduced padding */
+}
+
+footer p {
+    font-size: 1rem; /* Adjusted font size */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    header {
+        padding: 80px 10px; /* Adjusted padding */
+        font-size: 1.5rem; /* Adjusted font size */
+    }
+
+    header nav ul {
+        font-size: 1.5rem; /* Adjusted font size */
+    }
+
+    header nav ul li {
+        margin: 0 10px; /* Reduced margin */
+    }
+
+    #hero {
+        padding: 100px 10px; /* Adjusted padding */
+        min-height: 250px; /* Adjusted min-height */
+    }
+
+    .title-secondary-text {
+        font-size: 3rem; /* Adjusted font size */
+    }
+
+    .title-extra-text {
+        font-size: 2.5rem; /* Adjusted font size */
+    }
+
+    .title-button .btn {
+        padding: 10px 20px; /* Adjusted padding */
+        font-size: 1.25rem; /* Adjusted font size */
+    }
+
+    .news-title-section h2 {
+        font-size: 2.5rem; /* Adjusted font size */
+    }
+
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .card h3, .card p {
+        font-size: 1rem; /* Adjusted font size */
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 60px 10px; /* Adjusted padding */
+        font-size: 1.2rem; /* Adjusted font size */
+    }
+
+    header nav ul {
+        font-size: 1.2rem; /* Adjusted font size */
+    }
+
+    header nav ul li {
+        margin: 0 5px; /* Reduced margin */
+    }
+
+    #hero {
+        padding: 80px 10px; /* Adjusted padding */
+        min-height: 200px; /* Adjusted min-height */
+    }
+
+    .title-secondary-text {
+        font-size: 2.5rem; /* Adjusted font size */
+    }
+
+    .title-extra-text {
+        font-size: 2rem; /* Adjusted font size */
+    }
+
+    .title-button .btn {
+        padding: 8px 16px; /* Adjusted padding */
+        font-size: 1rem; /* Adjusted font size */
+    }
+
+    .news-title-section h2 {
+        font-size: 2rem; /* Adjusted font size */
+    }
+
+    .card h3, .card p {
+        font-size: 1rem; /* Adjusted font size */
+    }
+}

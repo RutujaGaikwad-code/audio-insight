@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bluetooth Hearing Aids</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .category-button {
+            margin: 0 10px;
+            cursor: pointer;
+            font-size: 18px;
+            text-decoration: none;
+            color: #007bff;
+        }
+        .category-slider, .bluetooth-description {
+            display: none; /* Hide sections by default */
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: lightgreen;
+        }
+        .adjustable-card {
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex; /* Use flexbox to center items */
+            flex-direction: column; /* Stack children vertically */
+            align-items: center; /* Center children horizontally */
+        }
+    
+        .live-container:hover {
+            transform: scale(1.05);
+        }
+    
+        .adjustable-card img {
+            height: auto; /* Maintain aspect ratio */
+            max-width: 50%; /* Set max width to 50% of the card */
+            object-fit: contain; /* Ensure the entire image is visible */
+            margin-top: 15px; /* Spacing above the image */
+            margin-bottom: 15px; /* Optional: add spacing below the image */
+        }
+        .card-body p {
+            font-family: 'Open Sans', sans-serif; /* Effective and readable font for info text */
+            font-size: 16px;
+            color: #333; /* Darker font color for better contrast and readability */
+        }
+        h5, h2, h3 {
+            font-size: 2rem;
+            color: #007bff; /* Heading color changed to blue */
+        }
+        h2, h3 {
+            font-family: 'Roboto', sans-serif;
+        }
+        .active-section {
+            display: block !important; /* Show the active section */
+        }
+        .info-section {
+            padding: 30px;
+        }
+        .info-section img {
+            max-width: 75%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+        .info-section p {
+            font-size: 20px; /* Slightly larger font for main text */
+        }
+        .info-section ul {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+    
+        .accordion-button {
+            font-size: 18px; /* Adjust the button font size */
+        }
+        .accordion-body {
+            font-size: 16px; /* Adjust the body font size */
+        }
+    
+        /* Add space above the FAQ section */
+        .faq-section {
+            margin-top: 100px; /* Adjust this value as needed for spacing */
+        }
+    
+        /* Optional: To ensure no other unwanted spacing is present */
+        .bluetooth-section {
+            margin-bottom: 100px; /* Optional: Adjust if you want to control space below the Bluetooth section */
+        }
+    </style>
+    
+</head>
+<body>
+    
+
+<!-- Button for Rechargeable Category Selection -->
+<div class="text-center my-4">
+    <button class="category-button" onclick="showRechargeableSection()">Rechargeable Hearing Aids</button>
+</div>
+
+<!-- Rechargeable Section: Description + Images + Buying Options -->
+<div id="rechargeableSection" class="rechargeable-description category-slider">
+    <div class="mb-4">
+        <h2 class="text-center">Convenient and Long-Lasting Rechargeable Hearing Aids</h2>
+        <div class="row info-section">
+            <div class="col-md-6">
+                <img src="images/rechargeable1.jpg" alt="Rechargeable Hearing Aids">
+            </div>  
+            <div class="col-md-6">
+                <p>Rechargeable hearing aids are designed to provide continuous hearing without the need for disposable batteries. Simply charge your aids overnight, and you’re ready for the day.</p>
+                <ul>
+                    <li>Long-lasting battery life—up to 24 hours on a single charge.</li>
+                    <li>Environmentally friendly with no need for regular battery replacements.</li>
+                    <li>Convenient charging case for storage and power on the go.</li>
+                    <li>Consistent performance with modern battery technology.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row info-section">
+            <div class="col-md-6 order-md-2">
+                <img src="images/rechargeable-benefits.jpg" alt="Rechargeable Benefits Image">
+            </div>
+            <div class="col-md-6 order-md-1">
+                <h3>Rechargeable Hearing Aids Benefits</h3>
+                <p>With rechargeable hearing aids, you enjoy a hassle-free experience:</p>
+                <ul>
+                    <li>No more fiddling with small batteries.</li>
+                    <li>More cost-effective in the long run.</li>
+                    <li>Always ready with fast and easy charging.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row info-section">
+            <div class="col-md-6">
+                <img src="images/rechargeable-accessories.jpg" alt="Rechargeable Accessories Image">
+            </div>
+            <div class="col-md-6">
+                <h3>Rechargeable Accessories</h3>
+                <p>Keep your rechargeable hearing aids running smoothly with essential accessories:</p>
+                <ul>
+                    <li>Charging Stations</li>
+                    <li>Portable Power Banks</li>
+                    <li>USB Chargers</li>
+                    <li>Replacement Charging Cases</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rechargeable Slider for Buying Options -->
+    <div id="rechargeableSlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="15000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <div class="card adjustable-card live-container">
+                            <h5 class="card-header">Rechargeable BTE</h5>
+                            <img src="images/rechargeable-bte.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 1">
+                            <div class="card-body">
+                                <p>Behind-the-ear hearing aids with rechargeable batteries for easy all-day use.</p>
+                                <a href="https://www.example.com" target="_blank" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card adjustable-card live-container">
+                            <h5 class="card-header">Rechargeable RIC</h5>
+                            <img src="images/rechargeable-ric.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 2">
+                            <div class="card-body">
+                                <p>Receiver-in-canal hearing aids with rechargeable capabilities for lasting power.</p>
+                                <a href="https://www.example.com" target="_blank" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card adjustable-card live-container">
+                            <h5 class="card-header">Rechargeable ITE</h5>
+                            <img src="images/rechargeable-ite.jpg" class="card-img-top" alt="Rechargeable Hearing Aid 3">
+                            <div class="card-body">
+                                <p>In-the-ear hearing aids with rechargeable batteries for convenience and power.</p>
+                                <a href="https://www.example.com" target="_blank" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carousel controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#rechargeableSlider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#rechargeableSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#rechargeableSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        </div>
+    </div>
+
+    <!-- Rechargeable FAQ Section -->
+    <div class="container my-4">
+        <h2 class="text-center">Frequently Asked Questions (FAQ) - Rechargeable Hearing Aids</h2>
+        <div class="accordion" id="rechargeableFaqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="rechargeableFaqHeading1">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#rechargeableFaqCollapse1" aria-expanded="true" aria-controls="rechargeableFaqCollapse1">
+                        What are the benefits of rechargeable hearing aids?
+                    </button>
+                </h2>
+                <div id="rechargeableFaqCollapse1" class="accordion-collapse collapse show" aria-labelledby="rechargeableFaqHeading1" data-bs-parent="#rechargeableFaqAccordion">
+                    <div class="accordion-body">
+                        Rechargeable hearing aids eliminate the need for disposable batteries, making them environmentally friendly and cost-effective. They are convenient and can be charged overnight for all-day use.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="rechargeableFaqHeading2">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rechargeableFaqCollapse2" aria-expanded="false" aria-controls="rechargeableFaqCollapse2">
+                        How long do rechargeable hearing aids last on a single charge?
+                    </button>
+                </h2>
+                <div id="rechargeableFaqCollapse2" class="accordion-collapse collapse" aria-labelledby="rechargeableFaqHeading2" data-bs-parent="#rechargeableFaqAccordion">
+                    <div class="accordion-body">
+                        Most rechargeable hearing aids last for 18-24 hours on a single charge, depending on usage patterns and the specific model. 
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="rechargeableFaqHeading3">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rechargeableFaqCollapse3" aria-expanded="false" aria-controls="rechargeableFaqCollapse3">
+                        Do rechargeable hearing aids come with a charger?
+                    </button>
+                </h2>
+                <div id="rechargeableFaqCollapse3" class="accordion-collapse collapse" aria-labelledby="rechargeableFaqHeading3" data-bs-parent="#rechargeableFaqAccordion">
+                    <div class="accordion-body">
+                        Yes, most rechargeable hearing aids come with a charging station or case. Some even include portable chargers for on-the-go power.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function showRechargeableSection() {
+        // Hide all other sections (if any) and show the Rechargeable section
+        document.getElementById('rechargeableSection').classList.add('active-section');
+    }
+</script>
+</body>
+</html>

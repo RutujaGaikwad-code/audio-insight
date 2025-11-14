@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comprehensive Hearing Test</title>
+  <link rel="stylesheet" href="htest.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="htest.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Comprehensive Hearing Test</h1>
+
+    <!-- Frequency Test Section -->
+    <div id="frequency-test">
+      <h3>Frequency Hearing Capacity Evaluation</h3>
+      <p>Click the plus and minus buttons to adjust the volume until you can clearly hear the sound.</p>
+      <button onclick="startFrequencyTest()">Start Frequency Test</button>
+      <br><br>
+      <div id="feedback-section" style="display:none;">
+        <div class="volume-control">
+          <button onclick="adjustVolume(-1)">-</button>
+          <input type="range" id="volumeSlider" min="0" max="100" value="0" onchange="updateVolumeDisplay()" />
+          <button onclick="adjustVolume(1)">+</button>
+        </div>
+        <p>Volume: <span id="volumeDisplay">0</span>%</p>
+        <p id="current-frequency"></p>
+        <button onclick="submitFeedback()">Submit Feedback</button>
+      </div>
+    </div>
+
+    <!-- Word Recognition Test Section -->
+    <div id="word-test" style="display: none;">
+      <h3>Word Recognition Test</h3>
+      <p id="word-instructions">Listen carefully to each word and select the correct option.</p>
+      <button id="playButton" onclick="playWord()">Play Word</button>
+      <div class="options" id="optionsContainer" style="display: none;">
+        <button id="option0" onclick="selectAnswer(0)">Option 1</button>
+        <button id="option1" onclick="selectAnswer(1)">Option 2</button>
+        <button id="option2" onclick="selectAnswer(2)">Option 3</button>
+        <button id="option3" onclick="selectAnswer(3)">Option 4</button>
+      </div>
+      <button id="submitButton" style="display: none;" onclick="submitAnswer()">Submit Answer</button>
+    </div>
+
+    <!-- Combined Results Section -->
+    <div id="result-area" style="display:none;">
+      <h2>Combined Hearing Test Results</h2>
+      <canvas id="hearingChart"></canvas>
+      <p class="result" id="finalResult"></p>
+    </div>
+  </div>
+</body>
+</html>

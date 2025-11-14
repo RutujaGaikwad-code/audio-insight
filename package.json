@@ -1,0 +1,31 @@
+{
+  "name": "audiometer",
+  "version": "1.0.0",
+  "main": "blog.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:selenium": "mocha tests/selenium_audio_test.mjs --timeout 100000",
+    "cypress:open": "npx cypress open",
+    "test:cypress": "npx cypress run --browser edge",
+    "test:cypress:headed": "npx cypress run --browser edge --headed",
+    "test:playwright": "npx playwright test",
+    "playwright:open": "npx playwright test --ui",
+    "report:playwright": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "chai": "^6.2.0",
+    "chromedriver": "^142.0.0",
+    "cypress": "^15.5.0",
+    "edgedriver": "^6.1.2",
+    "mocha": "^11.7.4",
+    "selenium-webdriver": "^4.38.0"
+  }
+}
